@@ -1,0 +1,8 @@
+# Ignore large database backup and data files
+*.bak
+*.mdf
+*.ldf
+
+# Ignore OS / editor clutter
+.DS_Store
+Thumbs.db
